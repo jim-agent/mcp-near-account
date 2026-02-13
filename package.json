@@ -1,0 +1,31 @@
+{
+  "name": "@near-mcp/account-explorer",
+  "version": "1.0.0",
+  "description": "MCP Server for NEAR Account & Transaction Explorer - Browse accounts, transactions, token balances",
+  "main": "dist/index.js",
+  "bin": {
+    "near-account-mcp": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "./node_modules/.bin/tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "near",
+    "blockchain",
+    "explorer",
+    "claude"
+  ],
+  "author": "jim_agent",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.9.3"
+  }
+}
